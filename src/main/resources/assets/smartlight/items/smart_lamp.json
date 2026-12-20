@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "smartlight:block/smart_lamp_off"
+  }
+}

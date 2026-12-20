@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "smartlight:block/smart_lamp_off"
+    },
+    "lit=true": {
+      "model": "smartlight:block/smart_lamp_on"
+    }
+  }
+}

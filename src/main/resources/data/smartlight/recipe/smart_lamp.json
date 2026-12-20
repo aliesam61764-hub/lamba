@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " G ",
+    "GTG",
+    " C "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "T": "minecraft:torch",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "smartlight:smart_lamp",
+    "count": 2
+  }
+}

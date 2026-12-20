@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "smartlight",
+  "version": "${version}",
+  "name": "SmartLight",
+  "description": "Wireless lamp and switch mod without redstone dust! Link lamps to a switch using the Smart Linker.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.smartlight.SmartLightMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
